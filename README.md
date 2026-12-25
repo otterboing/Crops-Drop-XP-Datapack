@@ -5,8 +5,6 @@ Make all crops drop **1 XP Point** each. <sub>(As it always should have been.)</
 
 <sub>Note: <b>1 XP Point</b>, not level. that would be busted.</sub>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_bcsXKN9CIE?si=jAhCmmUogYYjoJhf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ---
 
 Crops that drop XP:

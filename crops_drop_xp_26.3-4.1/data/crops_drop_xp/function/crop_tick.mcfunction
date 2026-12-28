@@ -1,0 +1,2 @@
+execute as @a at @s run execute as @e[type=item,distance=..32,name="636919-673734-1046526"] at @s run function crops_drop_xp:crop_xp
+clear @a[nbt={Inventory:[{"id":"minecraft:test_block"}]}] minecraft:test_block[item_name="636919-673734-1046526"]
